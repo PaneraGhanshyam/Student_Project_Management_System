@@ -1,0 +1,60 @@
+
+Student Project Management System
+Project Description
+The Student Project Management System (SPMS) is designed to manage and monitor student academic projects (Major / Minor / Research) efficiently. It facilitates project group formation, guide allocation, meeting tracking, and progress reporting in a systematic digital environment.
+The system provides role-based access for students, guides (faculty), and administrators, ensuring transparent communication, milestone tracking, and record maintenance throughout the project lifecycle.
+Screens List
+1. Authentication & Dashboard
+Login Page: Role-based authentication (Admin / Faculty / Student)
+Dashboard:
+Summary of ongoing projects, meetings, and pending actions.
+Profile: Update personal info and contact details.
+Master Configuration
+Project Type: Manage project categories (Major, Mini, Research).
+Staff: Add/edit staff eligible to be guides/evaluators.
+Academic Year / Department Setup
+Student & Group Management
+Student Master
+Project Group Creation
+Group Member Mapping
+Guide Allocation
+Group Approval
+Project Details Management
+Project Proposal Submission
+Project Approval
+Project Details View
+Document Uploads
+Project Meeting Management
+Meeting Schedule
+Meeting Entry
+Meeting Attendance
+Meeting History
+Reports & Analytics
+List of all projects with guide and type
+Details of members, attendance, and roles
+Marks and progress by group or type
+Export to Excel / PDF
+
+
+
+Database Schema Description
+ProjectType
+Purpose: Stores the list of available project types (e.g., Major Project, Mini Project, Research Project). Used to categorize student projects.
+
+Staff
+Purpose: Contains information about all staff members who can act as guides, conveners, or experts for student projects.
+
+Student
+Purpose: Stores student information including basic contact and identification details.
+
+ProjectGroupMember
+Purpose: Links students to project groups and defines their role (leader or member).
+
+ProjectGroup
+Purpose: Stores details about each project group formed by students. Each group is linked to a project type and supervised by staff members.
+
+ProjectMeeting
+Purpose: Stores information about project meetings held between students and their guide. Used to track discussions, progress, and feedback.
+
+ProjectMeetingAttendance
+Purpose: Tracks student attendance for each project meeting and records remarks related to their participation.
